@@ -1,0 +1,26 @@
+{
+  "name": "ai-news-reporter",
+  "version": "1.0.0",
+  "description": "Daily AI news summarizer — fetches, summarizes with Gemini, and emails a Word doc",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "start:prod": "node dist/index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "docx": "^8.5.0",
+    "dotenv": "^16.4.0",
+    "nodemailer": "^8.0.7",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/nodemailer": "^6.4.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "communities": {
+    "0": [
+      "config_ts",
+      "fetchers_index_fetchallnews",
+      "fetchers_index_rss_sources",
+      "fetchers_index_ts",
+      "fetchers_reddit_fetchreddit",
+      "fetchers_reddit_fetchsubreddit",
+      "fetchers_reddit_redditpost",
+      "fetchers_reddit_subreddits",
+      "fetchers_reddit_ts",
+      "fetchers_rss_fetchrss",
+      "fetchers_rss_isrecent",
+      "fetchers_rss_parser",
+      "fetchers_rss_striphtml",
+      "fetchers_rss_ts",
+      "fetchers_youtube_channels",
+      "fetchers_youtube_fetchyoutube",
+      "fetchers_youtube_ts",
+      "src_config_max_content_chars",
+      "src_config_since_hours",
+      "src_config_ts",
+      "src_fetchers_index_ts",
+      "src_fetchers_reddit_ts",
+      "src_fetchers_rss_ts",
+      "src_fetchers_youtube_ts"
+    ],
+    "1": [
+      "package_json",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_dependencies",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_dependencies_axios",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_dependencies_cheerio",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_dependencies_docx",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_dependencies_dotenv",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_dependencies_google_generative_ai",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_dependencies_nodemailer",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_dependencies_rss_parser",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_description",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_devdependencies",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_devdependencies_ts_node",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_devdependencies_types_node",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_devdependencies_types_nodemailer",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_devdependencies_typescript",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_main",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_name",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_scripts",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_scripts_build",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_scripts_start",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_scripts_start_prod",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_package_version"
+    ],
+    "2": [
+      "index_ts",
+      "mailer_ts",
+      "src_config_max_items_per_source",
+      "src_index_main",
+      "src_index_ts",
+      "src_mailer_sendreport",
+      "src_mailer_ts",
+      "src_summarizer_builddailyreport",
+      "src_summarizer_gemini_model",
+      "src_summarizer_generate",
+      "src_summarizer_model",
+      "src_summarizer_summarizesource",
+      "src_summarizer_ts",
+      "src_types_dailyreport",
+      "src_types_sourcesummary",
+      "src_types_ts",
+      "summarizer_ts",
+      "types_ts"
+    ],
+    "3": [
+      "tsconfig_json",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_esmoduleinterop",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_forceconsistentcasinginfilenames",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_lib",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_module",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_outdir",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_resolvejsonmodule",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_rootdir",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_skiplibcheck",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_strict",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions_target",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_exclude",
+      "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_include"
+    ],
+    "4": [
+      "context_checkpoint_summary",
+      "fetcher_ts",
+      "formatter_ts",
+      "notifier_ts",
+      "src_formatter_bodypara",
+      "src_formatter_buildworddoc",
+      "src_formatter_bulletpara",
+      "src_formatter_datestr",
+      "src_formatter_divider",
+      "src_formatter_heading1",
+      "src_formatter_rtlrun",
+      "src_formatter_sourceheader",
+      "src_formatter_ts"
+    ],
+    "5": [
+      "src_fetchers_index_fetchallnews",
+      "src_fetchers_index_rss_sources",
+      "src_fetchers_reddit_fetchreddit",
+      "src_fetchers_reddit_fetchsubreddit",
+      "src_fetchers_rss_fetchrss",
+      "src_fetchers_rss_isrecent",
+      "src_fetchers_rss_striphtml",
+      "src_fetchers_youtube_channels",
+      "src_fetchers_youtube_fetchyoutube",
+      "src_types_newsitem"
+    ],
+    "6": [
+      "concept_ai_news_pipeline",
+      "concept_cloud_scheduler",
+      "concept_gcp_deployment",
+      "concept_gemini_llm",
+      "concept_gmail_delivery",
+      "concept_word_doc_output",
+      "context_checkpoint",
+      "gcp_deployment_guide_he",
+      "gemini_to_claude"
+    ],
+    "7": [
+      "agent_routing_system",
+      "claude_graphify",
+      "claude_integration_rules",
+      "graphify_rules",
+      "graphify_workflow"
+    ],
+    "8": [
+      "coding_standards"
+    ],
+    "9": [
+      "ui_snippets_template"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2028985507246377,
+    "1": 0.09090909090909091,
+    "2": 0.30718954248366015,
+    "3": 0.14285714285714285,
+    "4": 0.38461538461538464,
+    "5": 0.28888888888888886,
+    "6": 0.3055555555555556,
+    "7": 0.4,
+    "8": 1.0,
+    "9": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_types_newsitem",
+      "label": "NewsItem",
+      "degree": 18
+    },
+    {
+      "id": "src_formatter_buildworddoc",
+      "label": "buildWordDoc()",
+      "degree": 13
+    },
+    {
+      "id": "src_types_dailyreport",
+      "label": "DailyReport",
+      "degree": 12
+    },
+    {
+      "id": "\u05de\u05e2\u05e7\u05d1_\u05e2\u05dc_\u05d7\u05d3\u05e9\u05d5\u05ea_ai_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 11
+    },
+    {
+      "id": "src_config_max_content_chars",
+      "label": "MAX_CONTENT_CHARS",
+      "degree": 9
+    },
+    {
+      "id": "src_index_main",
+      "label": "main()",
+      "degree": 8
+    },
+    {
+      "id": "src_summarizer_summarizesource",
+      "label": "summarizeSource()",
+      "degree": 8
+    },
+    {
+      "id": "src_summarizer_builddailyreport",
+      "label": "buildDailyReport()",
+      "degree": 8
+    },
+    {
+      "id": "fetchers_rss_fetchrss",
+      "label": "fetchRss()",
+      "degree": 8
+    },
+    {
+      "id": "src_fetchers_rss_fetchrss",
+      "label": "fetchRss",
+      "degree": 8
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Cloud Scheduler",
+      "target": "AI News Pipeline",
+      "source_files": [
+        "GCP_DEPLOYMENT_GUIDE_HE.md",
+        "src/index.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `Cloud Scheduler` unexpectedly reaches hub `AI News Pipeline`"
+    },
+    {
+      "source": "GCP Cloud Run Deployment",
+      "target": "AI News Pipeline",
+      "source_files": [
+        "GCP_DEPLOYMENT_GUIDE_HE.md",
+        "src/index.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories"
+    },
+    {
+      "source": "Context Checkpoint",
+      "target": "AI News Pipeline",
+      "source_files": [
+        "context_checkpoint.md",
+        "src/index.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `Context Checkpoint` unexpectedly reaches hub `AI News Pipeline`"
+    },
+    {
+      "source": "main()",
+      "target": "AI News Pipeline",
+      "source_files": [
+        "index.ts",
+        "src/index.ts"
+      ],
+      "confidence": "INFERRED",
+      "relation": "implements",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Gemini-Claude Collaboration Board",
+      "target": "Gemini LLM Integration",
+      "source_files": [
+        "GEMINI_TO_CLAUDE.md",
+        "src/summarizer.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (code \u2194 doc); connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 4801,
+    "output": 1416
+  }
+}

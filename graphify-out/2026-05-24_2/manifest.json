@@ -1,0 +1,82 @@
+{
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\config.ts": {
+    "mtime": 1779544642.9903314,
+    "ast_hash": "c0d5c1344e06b0fe2ebb28deeb8db407",
+    "semantic_hash": "c0d5c1344e06b0fe2ebb28deeb8db407"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\formatter.ts": {
+    "mtime": 1779548535.9727967,
+    "ast_hash": "ee4587910a5e8c84b6daa7c85f3616b8",
+    "semantic_hash": "ee4587910a5e8c84b6daa7c85f3616b8"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\index.ts": {
+    "mtime": 1779518921.2798967,
+    "ast_hash": "e7c8d3de11d0c103fd3d685ec7530b63",
+    "semantic_hash": "e7c8d3de11d0c103fd3d685ec7530b63"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\mailer.ts": {
+    "mtime": 1779518907.3509867,
+    "ast_hash": "a269c0c0d969b3ce494a37c5b807fe4f",
+    "semantic_hash": "a269c0c0d969b3ce494a37c5b807fe4f"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\summarizer.ts": {
+    "mtime": 1779546258.2814858,
+    "ast_hash": "3d713c1559cc37965151fcc45601bd06",
+    "semantic_hash": "3d713c1559cc37965151fcc45601bd06"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\types.ts": {
+    "mtime": 1779518686.1657891,
+    "ast_hash": "9e5a49d161dbdd7f2728a2aba5c3cd10",
+    "semantic_hash": "9e5a49d161dbdd7f2728a2aba5c3cd10"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\fetchers\\index.ts": {
+    "mtime": 1779544159.1253235,
+    "ast_hash": "f2d2a5a54151f69b80b0de911cf3386b",
+    "semantic_hash": "f2d2a5a54151f69b80b0de911cf3386b"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\fetchers\\reddit.ts": {
+    "mtime": 1779544694.7759085,
+    "ast_hash": "3e7c97c1c1b2984c38c926bc9b07a0b0",
+    "semantic_hash": "3e7c97c1c1b2984c38c926bc9b07a0b0"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\fetchers\\rss.ts": {
+    "mtime": 1779544677.463281,
+    "ast_hash": "753fe62435313d33c9a7fd74aaf02746",
+    "semantic_hash": "753fe62435313d33c9a7fd74aaf02746"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\src\\fetchers\\youtube.ts": {
+    "mtime": 1779544710.6889167,
+    "ast_hash": "5afe9c7c9700ee760c55afc8a4c72ec4",
+    "semantic_hash": "5afe9c7c9700ee760c55afc8a4c72ec4"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\CLAUDE.md": {
+    "mtime": 1779376853.9538548,
+    "ast_hash": "747e73a5e1af4b72c0d65c9169c23199",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\context_checkpoint.md": {
+    "mtime": 1778851076.5489113,
+    "ast_hash": "dd95f448269a5117ae89620e6caa6848",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\GCP_DEPLOYMENT_GUIDE_HE.md": {
+    "mtime": 1779519204.4013162,
+    "ast_hash": "12c59bb7e6496ebe1036bab44fbeb2ba",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\GEMINI_TO_CLAUDE.md": {
+    "mtime": 1779544323.0720983,
+    "ast_hash": "d22eebcb5b95eded8178b77e980ae167",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\package.json": {
+    "mtime": 1779520376.7717617,
+    "ast_hash": "8e9beba2ac36f51529b8f95dac02b336",
+    "semantic_hash": "8e9beba2ac36f51529b8f95dac02b336"
+  },
+  "C:\\Users\\ori2s\\\u05e4\u05e8\u05d5\u05d9\u05d9\u05e7\u05d8\u05d9\u05dd\\\u05de\u05e2\u05e7\u05d1 \u05e2\u05dc \u05d7\u05d3\u05e9\u05d5\u05ea AI\\tsconfig.json": {
+    "mtime": 1779518653.7645957,
+    "ast_hash": "3ffc42ca99b912f0f3f8f6db90e85976",
+    "semantic_hash": "3ffc42ca99b912f0f3f8f6db90e85976"
+  }
+}

@@ -1,0 +1,1019 @@
+{
+  "nodes": [
+    {
+      "id": "src_config_since_hours",
+      "label": "SINCE_HOURS",
+      "file_type": "code",
+      "source_file": "src/config.ts",
+      "source_location": "1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_config_max_content_chars",
+      "label": "MAX_CONTENT_CHARS",
+      "file_type": "code",
+      "source_file": "src/config.ts",
+      "source_location": "2",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_config_max_items_per_source",
+      "label": "MAX_ITEMS_PER_SOURCE",
+      "file_type": "code",
+      "source_file": "src/config.ts",
+      "source_location": "3",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_types_newsitem",
+      "label": "NewsItem",
+      "file_type": "code",
+      "source_file": "src/types.ts",
+      "source_location": "1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_types_sourcesummary",
+      "label": "SourceSummary",
+      "file_type": "code",
+      "source_file": "src/types.ts",
+      "source_location": "9",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_types_dailyreport",
+      "label": "DailyReport",
+      "file_type": "code",
+      "source_file": "src/types.ts",
+      "source_location": "14",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_formatter_buildworddoc",
+      "label": "buildWordDoc",
+      "file_type": "code",
+      "source_file": "src/formatter.ts",
+      "source_location": "81",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_formatter_rtlrun",
+      "label": "rtlRun",
+      "file_type": "code",
+      "source_file": "src/formatter.ts",
+      "source_location": "18",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_formatter_heading1",
+      "label": "heading1",
+      "file_type": "code",
+      "source_file": "src/formatter.ts",
+      "source_location": "22",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_formatter_bodypara",
+      "label": "bodyPara",
+      "file_type": "code",
+      "source_file": "src/formatter.ts",
+      "source_location": "32",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_formatter_bulletpara",
+      "label": "bulletPara",
+      "file_type": "code",
+      "source_file": "src/formatter.ts",
+      "source_location": "41",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_formatter_sourceheader",
+      "label": "sourceHeader",
+      "file_type": "code",
+      "source_file": "src/formatter.ts",
+      "source_location": "59",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_mailer_sendreport",
+      "label": "sendReport",
+      "file_type": "code",
+      "source_file": "src/mailer.ts",
+      "source_location": "4",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_summarizer_builddailyreport",
+      "label": "buildDailyReport",
+      "file_type": "code",
+      "source_file": "src/summarizer.ts",
+      "source_location": "30",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_summarizer_summarizesource",
+      "label": "summarizeSource",
+      "file_type": "code",
+      "source_file": "src/summarizer.ts",
+      "source_location": "18",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_summarizer_generate",
+      "label": "generate",
+      "file_type": "code",
+      "source_file": "src/summarizer.ts",
+      "source_location": "10",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_summarizer_gemini_model",
+      "label": "gemini-2.5-flash model",
+      "file_type": "concept",
+      "source_file": "src/summarizer.ts",
+      "source_location": "8",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_index_main",
+      "label": "main",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_index_fetchallnews",
+      "label": "fetchAllNews",
+      "file_type": "code",
+      "source_file": "src/fetchers/index.ts",
+      "source_location": "15",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_index_rss_sources",
+      "label": "RSS_SOURCES",
+      "file_type": "code",
+      "source_file": "src/fetchers/index.ts",
+      "source_location": "7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_rss_fetchrss",
+      "label": "fetchRss",
+      "file_type": "code",
+      "source_file": "src/fetchers/rss.ts",
+      "source_location": "15",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_rss_isrecent",
+      "label": "isRecent",
+      "file_type": "code",
+      "source_file": "src/fetchers/rss.ts",
+      "source_location": "7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_rss_striphtml",
+      "label": "stripHtml",
+      "file_type": "code",
+      "source_file": "src/fetchers/rss.ts",
+      "source_location": "11",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_reddit_fetchreddit",
+      "label": "fetchReddit",
+      "file_type": "code",
+      "source_file": "src/fetchers/reddit.ts",
+      "source_location": "34",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_reddit_fetchsubreddit",
+      "label": "fetchSubreddit",
+      "file_type": "code",
+      "source_file": "src/fetchers/reddit.ts",
+      "source_location": "16",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_youtube_fetchyoutube",
+      "label": "fetchYouTube",
+      "file_type": "code",
+      "source_file": "src/fetchers/youtube.ts",
+      "source_location": "10",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_fetchers_youtube_channels",
+      "label": "CHANNELS",
+      "file_type": "code",
+      "source_file": "src/fetchers/youtube.ts",
+      "source_location": "4",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_ai_news_pipeline",
+      "label": "AI News Pipeline",
+      "file_type": "concept",
+      "source_file": "src/index.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_gcp_deployment",
+      "label": "GCP Cloud Run Deployment",
+      "file_type": "concept",
+      "source_file": "GCP_DEPLOYMENT_GUIDE_HE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_cloud_scheduler",
+      "label": "Cloud Scheduler",
+      "file_type": "concept",
+      "source_file": "GCP_DEPLOYMENT_GUIDE_HE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_gemini_llm",
+      "label": "Gemini LLM Integration",
+      "file_type": "concept",
+      "source_file": "src/summarizer.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_word_doc_output",
+      "label": "Word Document Output",
+      "file_type": "concept",
+      "source_file": "src/formatter.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_gmail_delivery",
+      "label": "Gmail Email Delivery",
+      "file_type": "concept",
+      "source_file": "src/mailer.ts",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "gcp_deployment_guide_he",
+      "label": "GCP Deployment Guide (Hebrew)",
+      "file_type": "document",
+      "source_file": "GCP_DEPLOYMENT_GUIDE_HE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "gemini_to_claude",
+      "label": "Gemini-Claude Collaboration Board",
+      "file_type": "document",
+      "source_file": "GEMINI_TO_CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "context_checkpoint",
+      "label": "Context Checkpoint",
+      "file_type": "document",
+      "source_file": "context_checkpoint.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_index_main",
+      "target": "src_fetchers_index_fetchallnews",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.ts",
+      "source_location": "10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_main",
+      "target": "src_summarizer_builddailyreport",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.ts",
+      "source_location": "18",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_main",
+      "target": "src_formatter_buildworddoc",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.ts",
+      "source_location": "21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_main",
+      "target": "src_mailer_sendreport",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.ts",
+      "source_location": "24",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_index_fetchallnews",
+      "target": "src_fetchers_rss_fetchrss",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/index.ts",
+      "source_location": "19",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_index_fetchallnews",
+      "target": "src_fetchers_reddit_fetchreddit",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/index.ts",
+      "source_location": "20",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_index_fetchallnews",
+      "target": "src_fetchers_youtube_fetchyoutube",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/index.ts",
+      "source_location": "21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_youtube_fetchyoutube",
+      "target": "src_fetchers_rss_fetchrss",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/youtube.ts",
+      "source_location": "13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_builddailyreport",
+      "target": "src_summarizer_summarizesource",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "39",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_summarizesource",
+      "target": "src_summarizer_generate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "26",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_builddailyreport",
+      "target": "src_summarizer_generate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "45",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_generate",
+      "target": "src_summarizer_gemini_model",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "12",
+      "weight": 1.0
+    },
+    {
+      "source": "src_formatter_buildworddoc",
+      "target": "src_formatter_heading1",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts",
+      "source_location": "86",
+      "weight": 1.0
+    },
+    {
+      "source": "src_formatter_buildworddoc",
+      "target": "src_formatter_sourceheader",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts",
+      "source_location": "120",
+      "weight": 1.0
+    },
+    {
+      "source": "src_formatter_buildworddoc",
+      "target": "src_formatter_bodypara",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts",
+      "source_location": "106",
+      "weight": 1.0
+    },
+    {
+      "source": "src_formatter_buildworddoc",
+      "target": "src_formatter_bulletpara",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts",
+      "source_location": "126",
+      "weight": 1.0
+    },
+    {
+      "source": "src_formatter_heading1",
+      "target": "src_formatter_rtlrun",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "src/formatter.ts",
+      "source_location": "23",
+      "weight": 0.9
+    },
+    {
+      "source": "src_formatter_bodypara",
+      "target": "src_formatter_rtlrun",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts",
+      "source_location": "33",
+      "weight": 1.0
+    },
+    {
+      "source": "src_formatter_bulletpara",
+      "target": "src_formatter_rtlrun",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts",
+      "source_location": "42",
+      "weight": 1.0
+    },
+    {
+      "source": "src_formatter_sourceheader",
+      "target": "src_formatter_rtlrun",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts",
+      "source_location": "67",
+      "weight": 1.0
+    },
+    {
+      "source": "src_formatter_buildworddoc",
+      "target": "src_types_dailyreport",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts",
+      "source_location": "81",
+      "weight": 1.0
+    },
+    {
+      "source": "src_mailer_sendreport",
+      "target": "src_types_dailyreport",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/mailer.ts",
+      "source_location": "4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_builddailyreport",
+      "target": "src_types_dailyreport",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "30",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_summarizesource",
+      "target": "src_types_newsitem",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "18",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_summarizesource",
+      "target": "src_types_sourcesummary",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "27",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_index_fetchallnews",
+      "target": "src_types_newsitem",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/index.ts",
+      "source_location": "15",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_rss_fetchrss",
+      "target": "src_types_newsitem",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/rss.ts",
+      "source_location": "15",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_reddit_fetchreddit",
+      "target": "src_types_newsitem",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/reddit.ts",
+      "source_location": "34",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_youtube_fetchyoutube",
+      "target": "src_types_newsitem",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/youtube.ts",
+      "source_location": "10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_rss_fetchrss",
+      "target": "src_config_since_hours",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/rss.ts",
+      "source_location": "8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_rss_fetchrss",
+      "target": "src_config_max_content_chars",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/rss.ts",
+      "source_location": "8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_reddit_fetchreddit",
+      "target": "src_config_since_hours",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/reddit.ts",
+      "source_location": "3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_reddit_fetchreddit",
+      "target": "src_config_max_content_chars",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/reddit.ts",
+      "source_location": "3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_summarizesource",
+      "target": "src_config_max_content_chars",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_summarizer_summarizesource",
+      "target": "src_config_max_items_per_source",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/summarizer.ts",
+      "source_location": "3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_rss_fetchrss",
+      "target": "src_fetchers_rss_isrecent",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/rss.ts",
+      "source_location": "22",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_rss_fetchrss",
+      "target": "src_fetchers_rss_striphtml",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/rss.ts",
+      "source_location": "27",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_reddit_fetchreddit",
+      "target": "src_fetchers_reddit_fetchsubreddit",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/reddit.ts",
+      "source_location": "37",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_main",
+      "target": "concept_ai_news_pipeline",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "src/index.ts",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "concept_ai_news_pipeline",
+      "target": "concept_gemini_llm",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "src/summarizer.ts",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "concept_ai_news_pipeline",
+      "target": "concept_word_doc_output",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "src/formatter.ts",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "concept_ai_news_pipeline",
+      "target": "concept_gmail_delivery",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "src/mailer.ts",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "gcp_deployment_guide_he",
+      "target": "concept_gcp_deployment",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "GCP_DEPLOYMENT_GUIDE_HE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "gcp_deployment_guide_he",
+      "target": "concept_cloud_scheduler",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "GCP_DEPLOYMENT_GUIDE_HE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "concept_gcp_deployment",
+      "target": "concept_ai_news_pipeline",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "GCP_DEPLOYMENT_GUIDE_HE.md",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "concept_cloud_scheduler",
+      "target": "concept_ai_news_pipeline",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "GCP_DEPLOYMENT_GUIDE_HE.md",
+      "source_location": null,
+      "weight": 0.9
+    },
+    {
+      "source": "gemini_to_claude",
+      "target": "concept_gemini_llm",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "GEMINI_TO_CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "gemini_to_claude",
+      "target": "concept_gcp_deployment",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "GEMINI_TO_CLAUDE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "context_checkpoint",
+      "target": "concept_ai_news_pipeline",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "context_checkpoint.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_index_rss_sources",
+      "target": "src_fetchers_rss_fetchrss",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/index.ts",
+      "source_location": "19",
+      "weight": 1.0
+    },
+    {
+      "source": "src_fetchers_youtube_channels",
+      "target": "src_fetchers_youtube_fetchyoutube",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/youtube.ts",
+      "source_location": "10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_types_dailyreport",
+      "target": "src_types_sourcesummary",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/types.ts",
+      "source_location": "14",
+      "weight": 1.0
+    },
+    {
+      "source": "src_types_sourcesummary",
+      "target": "src_types_newsitem",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/types.ts",
+      "source_location": "9",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "news_fetching_pipeline",
+      "label": "News Fetching Pipeline",
+      "nodes": [
+        "src_fetchers_index_fetchallnews",
+        "src_fetchers_rss_fetchrss",
+        "src_fetchers_reddit_fetchreddit",
+        "src_fetchers_youtube_fetchyoutube"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/fetchers/index.ts"
+    },
+    {
+      "id": "core_data_types",
+      "label": "Core Data Types",
+      "nodes": [
+        "src_types_newsitem",
+        "src_types_sourcesummary",
+        "src_types_dailyreport"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/types.ts"
+    },
+    {
+      "id": "config_constants",
+      "label": "Configuration Constants",
+      "nodes": [
+        "src_config_since_hours",
+        "src_config_max_content_chars",
+        "src_config_max_items_per_source"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/config.ts"
+    },
+    {
+      "id": "word_doc_helpers",
+      "label": "Word Document Helpers",
+      "nodes": [
+        "src_formatter_rtlrun",
+        "src_formatter_heading1",
+        "src_formatter_bodypara",
+        "src_formatter_bulletpara",
+        "src_formatter_sourceheader"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/formatter.ts"
+    },
+    {
+      "id": "end_to_end_pipeline",
+      "label": "End-to-End AI News Pipeline",
+      "nodes": [
+        "src_index_main",
+        "src_fetchers_index_fetchallnews",
+        "src_summarizer_builddailyreport",
+        "src_formatter_buildworddoc",
+        "src_mailer_sendreport"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/index.ts"
+    },
+    {
+      "id": "deployment_concepts",
+      "label": "GCP Deployment Architecture",
+      "nodes": [
+        "concept_gcp_deployment",
+        "concept_cloud_scheduler",
+        "concept_ai_news_pipeline"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "GCP_DEPLOYMENT_GUIDE_HE.md"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 34101
+}
